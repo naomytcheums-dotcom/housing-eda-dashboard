@@ -9,6 +9,8 @@
 
 An exploratory data analysis dashboard over a **real public dataset** — the California Housing dataset (1990 US Census, 20,640 block groups), not synthetic data. A FastAPI backend computes the statistics; a small static frontend (vanilla JS + Chart.js, no build step) renders them as an interactive dashboard.
 
+![Dashboard screenshot](docs/screenshots/dashboard.jpeg)
+
 ## The dataset
 
 California Housing, distributed via `scikit-learn.datasets.fetch_california_housing` — median house value per census block group, alongside median income, housing age, average rooms/bedrooms, population, and location (latitude/longitude). A well-known, respected dataset in the ML community, first published by Pace & Barry (1997) and derived from the 1990 US Census.
